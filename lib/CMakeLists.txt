@@ -1,0 +1,1 @@
+add_library(Adapter adapter.h adapter.cpp)
